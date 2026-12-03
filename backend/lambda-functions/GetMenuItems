@@ -1,0 +1,56 @@
+import { DynamoDBClient, PutItemCommand } from "@aws-sdk/client-dynamodb";
+
+const dynamoClient = new DynamoDBClient({});
+
+export const handler = async (event) => {
+  try {
+    const body = typeof event.body === "string" ? JSON.parse(event.body) : event.body;
+    const { name, email } = body;
+
+    if (!email) {
+      return {
+        statusCode: 400,
+        headers: { "Access-Control-Allow-Origin": "*" },
+        body: JSON.stringify({ message: "Email is required" }),
+      };
+    }
+
+    // Save to DynamoDB with duplicate check
+    try {
+      await dynamoClient.send(new PutItemCommand({
+        TableName: "subscribers",
+        Item: {
+          email: { S: email },
+          name: { S: name || "" },
+          createdAt: { S: new Date().toISOString() }
+        },
+        ConditionExpression: "attribute_not_exists(email)" // prevents duplicates
+      }));
+
+      return {
+        statusCode: 201, // Created
+        headers: { "Access-Control-Allow-Origin": "*" },
+        body: JSON.stringify({ message: "Subscribed successfully!" }),
+      };
+
+    } catch (err) {
+      if (err.name === "ConditionalCheckFailedException") {
+        // Email already exists
+        return {
+          statusCode: 409, // Conflict
+          headers: { "Access-Control-Allow-Origin": "*" },
+          body: JSON.stringify({ message: "This email is already subscribed." }),
+        };
+      }
+      throw err; // rethrow other errors
+    }
+
+  } catch (error) {
+    console.error("ERROR:", error);
+    return {
+      statusCode: 500,
+      headers: { "Access-Control-Allow-Origin": "*" },
+      body: JSON.stringify({ message: error.message }),
+    };
+  }
+};
