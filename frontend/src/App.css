@@ -1,0 +1,452 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+body {
+  /* background-image: url("https://images7.alphacoders.com/422/422958.jpg"); */
+  background-image: url("https://www.85cbakerycafe.com/wp-content/uploads/2022/02/menu-bg.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+  
+}
+.nav{
+  background: transparent;
+  padding: 5px;
+  margin: 5px;
+}
+.link{
+  text-decoration: none;
+  color: bisque;
+}
+.link:hover{
+  text-decoration: none;
+  color: gold;
+}
+.heading1{
+  font-size: 4rem;
+  color: bisque;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-style: oblique;
+}
+.heading2{
+  font-size: 2rem;
+  color: bisque;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-style: italic;
+}
+.intropar{
+  font-size: 1rem;
+  color: bisque;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-style: italic;
+  text-align: center;
+  border-bottom: 1px solid burlywood;
+  padding: 5px;
+  margin: 5px;
+}
+.container1{
+  border: 1px solid bisque;
+  display: flex;
+  justify-content: space-between;
+  width: 120%;
+}
+.container1item{
+  width: 20%;
+}
+.container1 img{
+  position: relative;
+  right: 250px;
+}
+.cafelogo{
+  padding-right: 10px;
+
+}
+
+.info{
+ display: flex;
+ flex-direction: column;
+  color: gold;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-style: italic;
+  padding: 3px;
+}
+.mapheading{
+  color: bisque;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  padding: 3px;
+  font-style: italic;
+}
+label{
+  color: bisque;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-style: italic;
+}
+
+#copyrightinfo{
+ color: bisque;
+ font-size: 0.5rem;
+ position: relative;
+ padding: 5px;
+ 
+}
+.map1{
+  height: 400px;
+  position:relative;
+}
+#copyrightinfo a{
+  color: bisque;
+  text-decoration: none;
+ }
+ #copyrightinfo a:hover{
+  color: red;
+  text-decoration: none;
+ }
+
+input{
+  background: transparent;
+  margin: 10px;
+  color: bisque;
+}
+.header{
+  font-size: 3rem;
+  color: bisque;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-style: oblique;
+}
+.header p{
+  font-size: 2rem;
+  color: bisque;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-style: oblique;
+}
+#name{
+  width: 300px;
+  height: 1.5rem;
+  background: transparent;
+  color: bisque;
+  
+  
+}
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.form-group{
+
+  display: flex;
+  margin-bottom: 10px;
+  
+}
+.flex_item{
+  justify-self: left;
+  width: 50px;
+  margin: 0.5rem; 
+  
+}
+label{
+  margin-right: 10px;
+}
+input{
+  margin-left: 10px;
+}
+#email{
+  width: 300px;
+  height: 1.5rem;
+  background: transparent;
+  color: bisque;
+ 
+}
+
+.aboutuspic{
+  height: 400px;
+  width: 400px;
+  padding-bottom: 125px;
+}
+/* Mobile adjustments */
+/* Hide carousel on screens smaller than 768px (tablets and phones) */
+@media only screen and (max-width: 768px) {
+  .aboutus-carousel {
+    display: none;
+  }
+}
+
+.carousalcap{
+  color: gold;
+  font-weight: bold;
+}
+
+ 
+@media only screen and (max-width: 1280px) {
+  
+  .container1{
+    display: flex;
+    justify-content: space-between;
+    width: 120%;
+  }
+  .container1item{
+    width: 20%;
+  }
+  
+  .info{
+    font-size: 1em;
+    display: flex;
+    flex-direction: column;
+  }
+
+  #email{
+    width: 250px;
+    height: 1.5rem;
+    background: transparent;
+    color: bisque;
+    
+  }
+  #name{
+    width: 250px;
+    height: 1.5rem;
+    background: transparent;
+    color: bisque;
+   
+  }
+
+
+}
+@media only screen and (max-width: 992px) {
+  .container1{
+    display: flex;
+    justify-content: space-between;
+    width: 107.5%;
+    
+  }
+  .container1item{
+    width: 20%;
+  }
+  .info{
+    font-size: 1em;
+    display: flex;
+    flex-direction: column;
+  }
+  form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .form-group{
+  
+    display: flex;
+    margin-bottom: 10px;
+    
+  }
+  .flex_item{
+    justify-self: left;
+    width: 50px;
+    margin: 0.5rem; 
+    
+  }
+  label{
+    margin-right: 10px;
+  }
+  input{
+    margin-left: 10px;
+  }
+  #email{
+    width: 250px;
+    height: 1.5rem;
+    background: transparent;
+    color: bisque;
+    
+  }
+  #name{
+    width: 250px;
+    height: 1.5rem;
+    background: transparent;
+    color: bisque;
+    
+  }
+
+} 
+@media only screen and (max-width: 768px) {
+  
+  .container1{
+    display: flex;
+    justify-content: space-between;
+    width: 120%;
+  }
+  .container1item{
+    width: 20%;
+  }
+  .container img{
+    display: none;
+  }
+  
+  .info{
+    font-size: 1em;
+    display: flex;
+    flex-direction: column;
+  }
+
+  #email{
+    width: 250px;
+    height: 1.5rem;
+    background: transparent;
+    color: bisque;
+    
+  }
+  #name{
+    width: 250px;
+    height: 1.5rem;
+    background: transparent;
+    color: bisque;
+   
+  }
+
+
+}
+@media only screen and (max-width: 480px) {
+  
+  .container1{
+    display: flex;
+    justify-content: space-between;
+    width: 120%;
+  }
+  .container1item{
+    width: 20%;
+  }
+  .container img{
+    display: none;
+  }
+  
+  .info{
+    font-size: 1em;
+    display: flex;
+    flex-direction: column;
+  }
+  #email{
+    width: 250px;
+    height: 1.5rem;
+    background: transparent;
+    color: bisque;
+    
+  }
+  #name{
+    width: 250px;
+    height: 1.5rem;
+    background: transparent;
+    color: bisque;
+    
+  }
+  .aboutuspic{
+    height: 300px;
+  }
+  form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .form-group{
+  
+    display: flex;
+    margin-bottom: 10px;
+    
+  }
+  .flex_item{
+    justify-self: left;
+    width: 50px;
+    margin: 0.5rem; 
+    
+  }
+  label{
+    margin-right: 10px;
+  }
+  input{
+    margin-left: 10px;
+  }
+
+}
+
+.menu-section-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #d2691e; /* a warm, cafe-like brown */
+  text-align: center;
+  margin: 2rem 0 1rem 0;
+  border-bottom: 3px solid #d2691e;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+.menu-card {
+  background-color: #2c2c2c; /* dark gray for card background */
+  color: #f5f5f5;           /* light text color for contrast */
+  border: 1px solid #444;   /* subtle border to define the card edges */
+  border-radius: 10px;
+}
+
+.menu-card .menu-img {
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+  object-fit: contain;       /* show the whole image */
+  width: 100%;               /* fill the column width */
+  height: 100%;              /* fill the column height */
+  background-color: #1f1f1f; /* optional: dark background behind image */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem; 
+}
+
+.menu-card .card-body {
+  padding: 1rem;
+}
+
+.menu-section-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #f5a623; /* warm accent color */
+  text-align: center;
+  margin: 2rem 0 1rem 0;
+  border-bottom: 3px solid #f5a623;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.carousel-img {
+   max-height: 250px;      /* adjust as needed */
+  width: auto;            /* maintain aspect ratio */
+  margin: 0 auto;         /* center horizontally */
+  object-fit: contain; 
+}
