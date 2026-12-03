@@ -1,0 +1,30 @@
+# AWS Infrastructure
+
+This directory documents the AWS infrastructure used by the serverless application.
+
+## AWS Services
+
+- **Amazon S3:** Hosts the React frontend and stores menu item images retrieved and displayed by the application.
+- **Amazon CloudFront:** Distributes the React application through a content delivery network using Origin Access Control (OAC).
+- **Amazon Route 53:** Manages DNS records and the registered custom domain, babas-cafe.com, directing users to the AWS-hosted application.
+- **AWS Lambda:** Executes backend application logic and processes API requests.
+- **Amazon API Gateway:** Exposes API endpoints that connect the React frontend to AWS Lambda functions.
+- **Amazon DynamoDB:** Stores menu item details and user signup information, including names and email addresses.
+
+## Custom Domain
+
+The application uses **babas-cafe.com**, a custom domain that I personally registered through AWS Route 53. Route 53 manages the domain's DNS configuration, allowing users to access the application through its personalized web address.
+
+## Architecture
+
+The React frontend is hosted on Amazon S3 and distributed through Amazon CloudFront.
+
+Amazon Route 53 manages DNS resolution for babas-cafe.com, directing visitors to the CloudFront distribution to access the application.
+
+The application retrieves menu item images directly from the S3 bucket, while menu item details are retrieved from DynamoDB through API Gateway and AWS Lambda.
+
+The application also provides a user signup feature that allows visitors to enter their name and email address. This information is submitted through API Gateway, processed by an AWS Lambda function, and stored in DynamoDB.
+
+AWS Lambda acts as the backend processing layer, handling communication between the frontend, API Gateway, and DynamoDB.
+
+Overall, the architecture uses AWS serverless services to provide custom domain hosting, dynamic menu retrieval, image delivery, and user registration without requiring dedicated server infrastructure.
